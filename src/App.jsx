@@ -26,9 +26,9 @@ export default function App() {
       <main id="main">
         <Hero terminal={terminal} />
         <StackTicker />
-        <About />
         <Experience />
         <Projects />
+        <About />
         <GitHub github={github} />
         <Contact />
       </main>

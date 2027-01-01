@@ -39,6 +39,7 @@ const SLUG_RULES = [
   ['prisma', 'prisma'],
   ['docker', 'docker'],
   ['figma', 'figma'],
+  ['capacitor', 'capacitor'],
   ['expo', 'expo'],
   ['redux', 'redux'],
   ['jwt', 'jsonwebtokens'],

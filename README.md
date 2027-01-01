@@ -5,9 +5,9 @@ The styling is plain CSS on top of a small design-token system.
 
 ## Highlights
 
-- **Recruiter-first hero**: name, role, availability, years of experience (computed from
+- **Informative hero**: name, role, years of experience (computed from
   `CAREER_START`, so it never goes stale), location and resume, all visible without scrolling.
-- **Interactive terminal**: type `help`, `skills`, `sudo hire-me`… Tab autocompletes,
+- **Interactive terminal**: type `help`, `skills`, `sudo say-hello`… Tab autocompletes,
   ↑/↓ recalls history, and there are clickable suggestions for people who'd rather not type.
 - **Project case studies**: a featured project plus cards, each showing a framed screenshot
   once you add one (see below).
@@ -18,7 +18,7 @@ The styling is plain CSS on top of a small design-token system.
 - **Dark / light theme**: defaults to the OS preference, persists the user's choice, applies it
   before first paint (no flash) and cross-fades via the View Transitions API.
 - Scroll-spy nav, reading-progress bar, scroll reveals, cursor-following card glow, and a live
-  "local time in Pune" readout for recruiters in other time zones.
+  "local time in Pune" readout for visitors in other time zones.
 - Accessibility: semantic landmarks, skip link, visible focus states, labelled icon buttons,
   and full `prefers-reduced-motion` support.
 - SEO: descriptive meta, Open Graph tags and `Person` JSON-LD.

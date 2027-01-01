@@ -1,6 +1,6 @@
 import './Terminal.css';
 
-const SUGGESTIONS = ['help', 'projects', 'skills', 'sudo hire-me'];
+const SUGGESTIONS = ['help', 'projects', 'skills', 'sudo say-hello'];
 
 export function Terminal({ terminal }) {
   const { lines, input, setInput, booted, bodyRef, inputRef, onKeyDown, focus, execute } = terminal;

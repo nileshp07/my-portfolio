@@ -15,8 +15,7 @@ export function Hero({ terminal }) {
       <div className="container hero__grid">
         <div className="hero__copy">
           <p className="hero__status anim-in" style={stagger(0)}>
-            <span className="live-dot" aria-hidden="true" />
-            {profile.availability}
+            {profile.headline}
           </p>
 
           <h1 id="hero-title" className="hero__name anim-in" style={stagger(1)}>
@@ -24,14 +23,14 @@ export function Hero({ terminal }) {
           </h1>
 
           <p className="hero__tagline anim-in" style={stagger(2)}>
-            Full-stack developer building multi-tenant SaaS,{' '}
+            I build multi-tenant SaaS products,{' '}
             <span className="muted">from schema to screen.</span>
           </p>
 
           <p className="hero__lede anim-in" style={stagger(3)}>
-            {years}+ years shipping production features at <strong>{profile.company}</strong>: a
-            no-code form builder, tenant-scoped access control and LLM-powered form generation. I
-            care about clean data models and interfaces nobody has to think twice about.
+            {years}+ years shipping production software at <strong>{profile.company}</strong>: a
+            configurable ERP, an attendance and HR platform, and a class-booking system. My work runs
+            from React interfaces to access control, tenant-scoped data and LLM integrations.
           </p>
 
           <div className="hero__ctas anim-in" style={stagger(4)}>

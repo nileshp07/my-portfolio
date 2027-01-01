@@ -48,8 +48,8 @@ export function Contact() {
             Let&apos;s build something <span className="muted">that ships.</span>
           </h2>
           <p className="contact__intro">
-            I&apos;m looking for full-stack and frontend-leaning roles, remote or in Pune. Hiring, or
-            just want to talk shop? My inbox is open.
+            Have a question about my work, or want to talk about React, Node.js or multi-tenant
+            systems? Email or WhatsApp works best.
           </p>
 
           <div className="contact__email">

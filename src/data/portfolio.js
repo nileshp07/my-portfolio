@@ -12,7 +12,7 @@ export const CAREER_START = '2025-03';
 // Country code + number, digits only. Leave empty to hide the WhatsApp button.
 export const WHATSAPP_NUMBER = '917057695603';
 export const WHATSAPP_MESSAGE =
-  'Hi Nilesh, I saw your portfolio and would like to connect about an opportunity.';
+  'Hi Nilesh, I came across your portfolio and would like to connect.';
 
 export const profile = {
   name: 'Nilesh Parmar',
@@ -21,8 +21,7 @@ export const profile = {
   location: 'Pune, India',
   timezone: 'Asia/Kolkata',
   timezoneLabel: 'UTC+5:30',
-  availability: 'Open to full-stack & frontend roles',
-  workPreference: 'Remote or Pune',
+  headline: 'Full-stack developer · React + Node.js',
 };
 
 export const socials = {
@@ -32,9 +31,9 @@ export const socials = {
 };
 
 export const navLinks = [
-  { id: 'about', label: 'About' },
   { id: 'experience', label: 'Experience' },
   { id: 'projects', label: 'Projects' },
+  { id: 'about', label: 'About' },
   { id: 'github', label: 'GitHub' },
   { id: 'contact', label: 'Contact' },
 ];
@@ -65,6 +64,7 @@ export const skillGroups = [
       'JavaScript (ES6+)',
       'Next.js',
       'React Native',
+      'Capacitor',
       'Tailwind CSS',
       'Material UI',
       'shadcn/ui',
@@ -99,12 +99,13 @@ export const experience = [
     type: 'Full-time',
     location: 'Pune · On-site',
     bullets: [
-      'Built a **configurable form builder** for a multi-tenant ERP — organizations define their own data schemas, workflows and UIs without code changes.',
-      'Designed and implemented **role-based access control** for users and user groups, scoping permissions at form and form-group level across tenant boundaries.',
-      'Shipped **AI-powered form generation** on Firebase Cloud Functions and OpenRouter LLM APIs, engineering prompts that return reliable, structured JSON.',
-      'Modeled **tenant-scoped Firestore queries** so every read and write stays isolated to its organization.',
+      'Built a **configurable form builder** in React and TypeScript for a multi-tenant ERP, so organizations define their own forms, data structures and workflows without code changes.',
+      'Implemented **role-based access control** for users and groups, enforcing permissions across forms, form groups and organizational boundaries.',
+      'Built **AI-assisted form generation** with Firebase Cloud Functions and OpenRouter LLM APIs, turning plain-language requirements into structured form configurations.',
+      'Modeled **tenant-scoped Firestore access** so reads and writes stay within each organization.',
+      'Developed **new mobile app features** for an attendance and HR platform, including Bluetooth beacon kiosk attendance, and fixed bugs across the wider application.',
     ],
-    stack: ['React', 'TypeScript', 'Firebase', 'Cloud Functions', 'Node.js', 'OpenRouter'],
+    stack: ['React', 'TypeScript', 'Node.js', 'Firebase', 'Cloud Functions', 'Capacitor', 'OpenRouter'],
   },
   {
     role: 'Frontend Development Intern',
@@ -112,7 +113,7 @@ export const experience = [
     start: '2024-03',
     end: '2024-04',
     type: 'Internship',
-    location: 'Bengaluru · Remote',
+    location: 'Remote',
     bullets: [
       'Built **responsive React UI components** for client projects alongside the frontend team.',
       'Prototyped interfaces in **Figma** and translated designs into production-ready code.',
@@ -135,16 +136,16 @@ export const projects = [
     logo: '/projects/dexerp-logo.jpeg',
     logoInvert: true,
     imageAlt: 'DexERP logo',
-    role: 'Core contributor · full stack',
+    role: 'Innover Labs · Core contributor, full stack',
     summary:
-      'A multi-tenant ERP platform where every organization shapes its own forms, workflows and permissions — no deploy required.',
+      'A multi-tenant ERP platform where every organization shapes its own forms, workflows and permissions — no code changes required.',
     points: [
       'Configurable form builder — orgs define custom forms, data structures and workflows without code changes',
       'Tenant-scoped Firestore access patterns with granular RBAC',
       'AI-generated form configurations via server-side LLM integrations',
     ],
     stack: ['React', 'TypeScript', 'Node.js', 'Firebase', 'OpenRouter'],
-    note: 'Proprietary product — happy to walk through it on a call.',
+    note: 'Proprietary product, so the source is private.',
   },
   {
     name: 'ClockIn HR',
@@ -152,15 +153,15 @@ export const projects = [
     logo: '/projects/clockinhr-logo-light.png',
     logoDark: '/projects/clockinhr-logo-dark.png',
     imageAlt: 'ClockIn HR logo',
-    role: 'Contributor · part of the Innover Labs product team',
+    role: 'Innover Labs · Mobile features and app-wide fixes',
     summary:
-      'A multi-tenant attendance and HR platform for multi-site teams — face-recognition clock-in, shifts, leave and payroll on web, Android and iOS.',
+      'A multi-tenant attendance and HR platform for multi-site teams, covering face-recognition clock-in, shifts, leave and payroll on web, Android and iOS.',
     points: [
-      'Login-free kiosk flow: detects a nearby Bluetooth beacon, resolves the org and site, then triggers face scanning for attendance',
-      'Shift-aware scheduled jobs that message employees based on their assigned shifts',
-      'Platform covers attendance, organization and site management, shifts and HR operations',
+      'Worked on a login-free kiosk flow that detects a nearby Bluetooth beacon, resolves the org and site, then starts a face scan to mark attendance',
+      'Supported scheduled jobs that message employees based on their assigned shifts',
+      'Shipped new mobile app features and fixed bugs across the wider application',
     ],
-    stack: ['React', 'Capacitor', 'Node.js', 'Express', 'PostgreSQL', 'AWS'],
+    stack: ['React', 'Capacitor', 'Node.js', 'Express', 'PostgreSQL'],
     liveUrl: 'https://www.clockinhr.com',
   },
   {
@@ -168,6 +169,7 @@ export const projects = [
     kicker: 'Booking platform',
     logo: '/projects/hpx-logo.png',
     imageAlt: 'HPX Hybrid Performance Studio logo',
+    role: 'Innover Labs · Client product',
     summary:
       'A class-booking platform for a fitness studio — members self-book trainer-led sessions while admins run the schedule.',
     points: [
@@ -180,23 +182,9 @@ export const projects = [
     liveUrl: 'https://hpxstudio.com/',
   },
   {
-    name: 'KhataBuddy',
-    kicker: 'Mobile app',
-    status: 'In progress',
-    image: null,
-    summary:
-      'A cross-platform app for splitting group expenses, with real-time sync and per-user debt settlement.',
-    points: [
-      'Real-time Firestore sync across every group member',
-      'Normalized debt graph minimizes settlement transactions',
-      'Offline-first state reconciliation',
-    ],
-    stack: ['React Native', 'Expo', 'Firebase', 'NativeWind', 'TypeScript'],
-    note: 'Private repo · in active development',
-  },
-  {
     name: 'Natours',
     kicker: 'Backend REST API',
+    role: 'Personal project',
     image: null,
     summary:
       'A RESTful tour-booking API built on an MVC architecture, with auth, authorization and a flexible query layer.',

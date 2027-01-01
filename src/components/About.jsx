@@ -24,29 +24,29 @@ export function About() {
         <SectionHeader
           id="about-title"
           kicker="About"
-          title="Backend-minded."
-          subtitle="Product-focused."
+          title="Full-stack by practice."
+          subtitle="Product-focused by habit."
         />
 
         <div className="bento">
           <Reveal className="bento__card bento__story">
             <p className="bento__lead">
-              I&apos;m a full-stack developer at <strong>{profile.company}</strong> in Pune, where
-              I&apos;ve spent the last {years}+ years building DexERP, a multi-tenant ERP in which
-              every organization shapes its own forms, workflows and permissions.
+              I&apos;m a full-stack developer at <strong>{profile.company}</strong> in Pune. Over the
+              last {years}+ years I&apos;ve worked on DexERP, a multi-tenant ERP in which every
+              organization shapes its own forms, workflows and permissions.
             </p>
             <p>
-              I work across the stack, but I&apos;ve been gravitating toward{' '}
-              <strong>backend architecture and system design</strong>: data models, access control,
-              and getting LLMs to return something a program can actually trust. Day to day, that
-              means forms, dashboards and data-heavy tools.
+              I like owning a feature end to end: the <strong>data model and access rules</strong>,
+              the API behind it, and the <strong>React interface</strong> people use. Day to day,
+              that means configurable forms, dashboards, mobile features and getting LLMs to return
+              output a program can trust.
             </p>
             <p>
-              Outside work I&apos;m picking up DevOps and Web3, with a long-term goal of taking a
+              I&apos;m currently going deeper on system design and DevOps, working toward taking a
               product from idea to production on my own.
             </p>
             <div className="bento__cta">
-              <p>Looking for full-stack and frontend roles, remote or in Pune.</p>
+              <p>Want to talk through any of this work?</p>
               <a className="btn btn--ghost btn--sm" href="#contact">
                 Get in touch
                 <ArrowRight />
@@ -84,15 +84,15 @@ export function About() {
             <dl className="now-list">
               <div>
                 <dt className="label">Building</dt>
-                <dd>DexERP at {profile.company}</dd>
+                <dd>Multi-tenant products at {profile.company}</dd>
               </div>
               <div>
-                <dt className="label">Side project</dt>
-                <dd>KhataBuddy, a React Native expense splitter</dd>
+                <dt className="label">Core stack</dt>
+                <dd>React, TypeScript, Node.js and Firebase</dd>
               </div>
               <div>
                 <dt className="label">Learning</dt>
-                <dd>DevOps and Web3</dd>
+                <dd>System design and DevOps</dd>
               </div>
             </dl>
           </Reveal>

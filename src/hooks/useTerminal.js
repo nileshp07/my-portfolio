@@ -35,11 +35,11 @@ const COMMANDS = [
   'email',
   'socials',
   'clear',
-  'sudo hire-me',
+  'sudo say-hello',
   ...Object.keys(SECTIONS),
 ];
 
-const LS_OUTPUT = 'about/  experience/  projects/  github/  certs/  contact/';
+const LS_OUTPUT = 'experience/  projects/  about/  github/  certs/  contact/';
 
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -83,15 +83,15 @@ export function useTerminal({ theme, setTheme }) {
       if (cmd === 'help')
         return [
           line('txt', 'available commands'),
-          line('out', '  about · experience · projects · github · certs · contact'),
-          line('out', '  whoami    who is this guy'),
+          line('out', '  experience · projects · about · github · certs · contact'),
+          line('out', '  whoami    who is nilesh'),
           line('out', '  skills    the toolbox'),
           line('out', '  resume    open resume.pdf'),
           line('out', '  email     copy my email'),
           line('out', '  socials   all the links'),
           line('out', '  theme     toggle dark / light'),
           line('out', '  clear     wipe the session'),
-          line('warn', '  sudo hire-me   (recruiters only)'),
+          line('warn', '  sudo say-hello   (skip to contact)'),
           line('dim', '  tip: ↑/↓ for history, tab to autocomplete'),
         ];
 
@@ -138,16 +138,16 @@ export function useTerminal({ theme, setTheme }) {
         return [];
       }
 
-      if (['sudo hire-me', 'sudo hire me', 'hire-me', 'hire me', 'hire'].includes(cmd)) {
+      if (['sudo say-hello', 'sudo say hello', 'say-hello', 'hello', 'hi'].includes(cmd)) {
         jump('contact', 'contact');
         return [
-          line('dim', '[sudo] password for recruiter: ••••••••'),
+          line('dim', '[sudo] password for guest: ••••••••'),
           line('ok', 'access granted ✓ — opening a direct line…'),
         ];
       }
 
       if (cmd === 'exit') return [line('warn', 'nice try. there is no escape from good engineering.')];
-      if (cmd.startsWith('sudo')) return [line('err', 'recruiter is not in the sudoers file. try `sudo hire-me`')];
+      if (cmd.startsWith('sudo')) return [line('err', 'guest is not in the sudoers file. try `sudo say-hello`')];
 
       return [line('err', `zsh: command not found: ${cmd}`), line('dim', 'type `help` for the full list')];
     },

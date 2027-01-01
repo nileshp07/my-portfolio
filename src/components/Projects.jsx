@@ -76,7 +76,7 @@ function ProjectLinks({ project }) {
     <div className="project-links">
       {project.liveUrl && (
         <a className="btn btn--primary btn--sm" href={project.liveUrl} target="_blank" rel="noreferrer">
-          Live demo
+          Visit site
           <ArrowUpRight />
         </a>
       )}
@@ -139,7 +139,7 @@ export function Projects() {
           id="projects-title"
           kicker="Projects"
           title="Selected work."
-          subtitle="Shipped and in progress."
+          subtitle="Products and APIs."
         />
 
         <div className="projects__grid">

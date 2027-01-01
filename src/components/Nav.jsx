@@ -6,7 +6,7 @@ import { SocialLinks } from './ui/SocialLinks.jsx';
 import './Nav.css';
 
 // Every section is observed so the highlight clears on sections without a link.
-const SPY_IDS = ['top', 'about', 'experience', 'projects', 'github', 'contact'];
+const SPY_IDS = ['top', 'experience', 'projects', 'about', 'github', 'contact'];
 
 export function Nav({ theme, toggleTheme }) {
   const [open, setOpen] = useState(false);
